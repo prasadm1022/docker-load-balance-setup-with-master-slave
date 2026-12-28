@@ -1,5 +1,5 @@
 /*
- * Copyright 2022 Prasad Madusanka Basnayaka
+ * Copyright 2022 Prasad Madusanka <prasadmupwork@gmail.com>
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -31,7 +31,7 @@ import org.upwork.prototype.authentication.JwtAuthenticationFilter;
 /**
  * Security Configurations
  *
- * @author prasadm
+ * @author Prasad Madusanka
  * @since 14 June 2022
  */
 

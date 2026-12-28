@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <!--
-~ Copyright 2022 Prasad Madusanka Basnayaka
+~ Copyright 2022 Prasad Madusanka <prasadmupwork@gmail.com>
 ~
 ~ Licensed under the Apache License, Version 2.0 (the "License");
 ~ you may not use this file except in compliance with the License.
@@ -24,6 +24,18 @@
     <groupId>org.upwork.prototype</groupId>
     <artifactId>mysql-service-1</artifactId>
     <version>1.0</version>
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+    </licenses>
+    <developers>
+        <developer>
+            <name>Prasad Madusanka</name>
+            <email>prasadmupwork@gmail.com</email>
+        </developer>
+    </developers>
     <packaging>war</packaging>
 
     <parent>
